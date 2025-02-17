@@ -59,6 +59,7 @@ cd
 wget https://community-static.aldebaran.com/resources/2.5.10/Python%20SDK/pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
 tar -xvf pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
 mv pynaoqi-python2.7-2.5.7.1-linux64 pynaoqi
+rm pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
 ```
 add the following line to the bottom of .bashrc by editting the file using `nano ~/.bashrc`
 ```
