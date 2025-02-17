@@ -34,7 +34,7 @@ sudo podman machine start
 
 ```
 podman pull centminmod/docker-ubuntu-vnc-desktop
-podman run  --name pepper-vnc --platform linux/amd64 -p 6080:80 -e USER=ubuntu -e PASSWORD=ubuntu centminmod/docker-ubuntu-vnc-desktop
+podman run  --name pepper-vnc --platform linux/amd64 -p 6080:80 -p 5900:5900 -e USER=ubuntu -e PASSWORD=ubuntu centminmod/docker-ubuntu-vnc-desktop
 ```
 access the instance at [http://localhost:6080](http://localhost:6080)
 
