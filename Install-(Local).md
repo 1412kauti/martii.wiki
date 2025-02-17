@@ -8,8 +8,8 @@
  * Spare Drive in Workstation/PC/Laptop
    
 1.1 Alternate Modes:
- * VMWare Image [here](https://dlconusc1.linuxvmimages.com/046389e06777452db2ccf9a32efa3760:virtualbox/U/16.04/Ubuntu_16.04.07_VB.zip)
- * VirtualBox Image [here](https://dlconusc1.linuxvmimages.com/046389e06777452db2ccf9a32efa3760:virtualbox/U/16.04/Ubuntu_16.04.07_VB.zip)
+ * VMWare Image [here](https://www.linuxvmimages.com/images/ubuntu-1604/)
+ * VirtualBox Image [here](https://www.linuxvmimages.com/images/ubuntu-1604/)
 > Instructions to Use the Hyopervisor method are detailed [here](https://www.linuxvmimages.com/how-to-use/)
 
 > Dual Booting a Linux Distro with Windows on the same Drive is NOT RECOMMENDED
