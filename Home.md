@@ -1,6 +1,6 @@
 # Dev Environment Setup (MacOS, Windows, Linux)
 
-## Step 1: Download Podman CLI/ Desktop
+## Download Podman CLI/ Desktop
 ### Windows:
 1. Download Podman Desktop from [here](https://podman-desktop.io/)
 2. (Optional) Download the other plugins (kubernetes, etc...)
