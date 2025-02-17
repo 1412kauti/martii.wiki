@@ -30,3 +30,52 @@ sudo apt install podman
 sudo podman machine init
 sudo podman machine start
 ```
+## Pull Docker Image
+
+```
+podman pull centminmod/docker-ubuntu-vnc-desktop
+podman run  --name pepper-vnc --platform linux/amd64 -p 6080:80 -e USER=ubuntu -e PASSWORD=ubuntu centminmod/docker-ubuntu-vnc-desktop
+```
+access the instance at [http://localhost:6080](http://localhost:6080)
+
+## Install ROS 1 Kinetic
+```
+sudo apt update
+sudo apt upgrade -y
+sudo apt install git curl zip wget -y
+sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'
+curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo apt-key add -
+sudo apt-get update
+sudo apt-get install ros-kinetic-desktop-full -y
+sudo apt-get install python-rosdep -y
+sudo rosdep init
+rosdep update
+echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc
+source ~/.bashrc
+```
+## Install NaoQi Driver
+```
+cd
+wget https://community-static.aldebaran.com/resources/2.5.10/Python%20SDK/pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
+tar -xvf pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
+mv pynaoqi-python2.7-2.5.7.1-linux64 pynaoqi
+echo "export PYTHONPATH=${PYTHONPATH}:/home/ubuntu/pynaoqi/lib/python2.7/site-packages" >> ~/.bashrc
+source ~/.bashrc
+python -c "import pynaoqi"
+```
+## Install Choreographe
+```
+cd
+wget https://community-static.aldebaran.com/resources/2.5.10/Choregraphe/choregraphe-suite-2.5.10.7-linux64-setup.run
+chmod +x choregraphe-suite-2.5.10.7-linux64-setup.run
+sudo ./choregraphe-suite-2.5.10.7-linux64-setup.run
+```
+# Daily Driving Podman
+## Start
+```
+Podman Desktop --> Dashboard --> pepper_vnc --> Start --> http://localhost:6080
+```
+## Stop
+```
+Podman Desktop --> Dashboard --> pepper_vnc --> Stop
+```
