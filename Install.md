@@ -59,7 +59,13 @@ cd
 wget https://community-static.aldebaran.com/resources/2.5.10/Python%20SDK/pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
 tar -xvf pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
 mv pynaoqi-python2.7-2.5.7.1-linux64 pynaoqi
-echo "export PYTHONPATH=${PYTHONPATH}:/home/ubuntu/pynaoqi/lib/python2.7/site-packages" >> ~/.bashrc
+```
+add the following line to the bottom of .bashrc by editting the file using `nano ~/.bashrc`
+```
+export PYTHONPATH=${PYTHONPATH}:/home/ubuntu/pynaoqi/lib/python2.7/site-packages
+```
+exit `nano` by saving (`Ctrl + O`) and then exit (`Ctrl + X`)
+```
 source ~/.bashrc
 python -c "import pynaoqi"
 ```
