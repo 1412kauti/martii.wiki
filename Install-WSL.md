@@ -63,3 +63,35 @@ curl -s https://raw.githubusercontent.com/ros/rosdistro/master/ros.asc | sudo ap
 sudo apt update
 sudo apt install ros-kinetic-desktop-full
 ```
+## Install NaoQi Driver
+```
+cd 
+wget https://community-static.aldebaran.com/resources/2.5.10/NAOqi%20SDK/naoqi-sdk-2.5.7.1-linux64.tar.gz
+tar -xvf naoqi-sdk-2.5.7.1-linux64.tar.gz
+mv naoqi-sdk-2.5.7.1-linux64 naoqi
+rm naoqi-sdk-2.5.7.1-linux64.tar.gz
+```
+## Install PyNaoQi Driver
+```
+cd
+wget https://community-static.aldebaran.com/resources/2.5.10/Python%20SDK/pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
+tar -xvf pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
+mv pynaoqi-python2.7-2.5.7.1-linux64 pynaoqi
+rm pynaoqi-python2.7-2.5.7.1-linux64.tar.gz
+```
+add the following line to the bottom of .bashrc by editting the file using `nano ~/.bashrc`
+```
+export PYTHONPATH=${PYTHONPATH}:/home/ubuntu/pynaoqi/lib/python2.7/site-packages
+```
+exit `nano` by saving (`Ctrl + O`) and then exit (`Ctrl + X`)
+```
+source ~/.bashrc
+python -c "import pynaoqi"
+```
+## Install Choreographe
+```
+cd
+wget https://community-static.aldebaran.com/resources/2.5.10/Choregraphe/choregraphe-suite-2.5.10.7-linux64-setup.run
+chmod +x choregraphe-suite-2.5.10.7-linux64-setup.run
+sudo ./choregraphe-suite-2.5.10.7-linux64-setup.run
+```
