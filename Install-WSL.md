@@ -58,7 +58,7 @@ export PYTHONPATH=${PYTHONPATH}:/home/${USER}/pynaoqi/lib/python2.7/site-package
 exit `nano` by saving (`Ctrl + O`) and then exit (`Ctrl + X`)
 ```
 source ~/.bashrc
-python -c "import pynaoqi"
+python -c "import naoqi"
 ```
 ## Install Choreographe
 ```
